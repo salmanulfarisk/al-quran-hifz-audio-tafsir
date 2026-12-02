@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Al Quran: Hifz, Audio, Tafsir — Free Offline Android Quran App</title>
+  <meta name="description" content="Al Quran: Hifz, Audio, Tafsir is a 100% free, ad-free Android app featuring offline Tasmee' voice Hifz recitation aid, 40+ offline Tafsirs, word-by-word translation, and Android Auto audio support." />
+  <meta name="keywords" content="Al Quran, Quran Hifz app, offline Tafsir, Tasmee voice recitation, Quran Android Auto, ad-free Quran app, Quran memorization Android" />
+  <link rel="canonical" href="https://salmanulfarisk.github.io/al-quran-hifz-audio-tafsir/" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Al Quran: Hifz, Audio, Tafsir — Free Offline Android App" />
+  <meta property="og:description" content="Memorize, listen, and study the Holy Quran offline with Tasmee' voice Hifz assistance, 40+ Tafsirs, and Android Auto support. 100% free with zero ads." />
+  <meta property="og:url" content="https://salmanulfarisk.github.io/al-quran-hifz-audio-tafsir/" />
+
+  <!-- Structured Data for Google & AI Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Al Quran: Hifz, Audio, Tafsir",
+    "operatingSystem": "Android",
+    "applicationCategory": "ReferenceApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Salmanul Faris"
+    },
+    "url": "https://salmanulfarisk.github.io/al-quran-hifz-audio-tafsir/",
+    "installUrl": "https://play.google.com/store/apps/details?id=com.salmanul.alquran",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.salmanul.alquran",
+    "softwareVersion": "2.6.4",
+    "featureList": [
+      "Offline Tasmee' voice recitation aid for Hifz memorization",
+      "40+ offline Tafsirs and word-by-word translations",
+      "Full Surah and Ayah audio recitation with background playback",
+      "Android Auto media compatibility for hands-free listening",
+      "Lightweight 12.6 MB package optimized for all Android devices",
+      "100% free with zero advertisements or subscriptions"
+    ],
+    "description": "A lightweight, 100% free and ad-free Android Quran application designed for daily recitation, Hifz memorization with Tasmee' voice assistance, offline Tafsir study, and Android Auto playback."
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b1411;
+      --surface: #12201b;
+      --surface-border: #1e352d;
+      --primary: #10b981;
+      --primary-hover: #059669;
+      --text: #f3f7f5;
+      --muted: #9eb3aa;
+      --badge-bg: rgba(16, 185, 129, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 0 3rem;
+    }
+
+    .pill {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--primary);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1.1rem;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.85rem);
+      font-weight: 800;
+      line-height: 1.18;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      max-width: 650px;
+      margin: 0 auto 2rem;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background: var(--primary);
+      color: #04130d;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 0.85rem 1.6rem;
+      border-radius: 0.65rem;
+      text-decoration: none;
+      transition: background 0.18s ease, transform 0.18s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--surface-border);
+      font-weight: 600;
+      font-size: 0.98rem;
+      padding: 0.85rem 1.4rem;
+      border-radius: 0.65rem;
+      text-decoration: none;
+      transition: border-color 0.18s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--primary);
+    }
+
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 0.85rem;
+      margin: 1.5rem 0 3rem;
+      text-align: center;
+    }
+
+    .spec-item {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: 0.75rem;
+      padding: 1rem;
+    }
+
+    .spec-value {
+      display: block;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .spec-label {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1.25rem;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.15rem;
+      margin-bottom: 3rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: 0.85rem;
+      padding: 1.4rem;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+      color: var(--text);
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      border-top: 1px solid var(--surface-border);
+      padding-top: 2rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="pill">100% Free • Zero Ads • Offline First</span>
+      <h1>Al Quran: Hifz, Audio, Tafsir</h1>
+      <p class="subtitle">
+        A fast, lightweight Android application built for daily Quran recitation, voice-assisted Hifz memorization, deep offline Tafsir study, and hands-free Android Auto listening.
+      </p>
+      <div class="cta-group">
+        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.salmanul.alquran" target="_blank" rel="noopener">
+          Get it on Google Play
+        </a>
+        <a class="btn-secondary" href="https://github.com/salmanulfarisk/al-quran-hifz-audio-tafsir" target="_blank" rel="noopener">
+          View Project on GitHub
+        </a>
+      </div>
+    </header>
+
+    <section class="specs" aria-label="App Highlights">
+      <div class="spec-item">
+        <span class="spec-value">40+ Tafsirs</span>
+        <span class="spec-label">Available Offline</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-value">Tasmee' Hifz</span>
+        <span class="spec-label">Voice Recitation Aid</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-value">~12.6 MB</span>
+        <span class="spec-label">Fast & Lightweight</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-value">$0 / No Ads</span>
+        <span class="spec-label">No Subscriptions</span>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-heading">
+      <h2 id="features-heading">Key Features</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Tasmee' Voice Hifz Assistant</h3>
+          <p>Practice and test your Quran memorization offline with real-time voice recitation tracking designed to catch missed words and strengthen Hifz retention.</p>
+        </article>
+
+        <article class="card">
+          <h3>40+ Offline Tafsirs & Translations</h3>
+          <p>Study classical and contemporary Quranic exegesis alongside word-by-word meanings without requiring an active internet connection.</p>
+        </article>
+
+        <article class="card">
+          <h3>Android Auto Audio Support</h3>
+          <p>Listen to continuous Surah and Ayah recitations safely while driving with native Android Auto media controls and background playback.</p>
+        </article>
+
+        <article class="card">
+          <h3>High-Contrast Mushaf Reading</h3>
+          <p>Clean, distraction-free Arabic typography with customizable font sizes, bookmarking, and instant Surah and Juz navigation.</p>
+        </article>
+
+        <article class="card">
+          <h3>Built for Every Android Device</h3>
+          <p>Engineered natively in Kotlin for smooth, crash-free performance and minimal battery or storage usage—even on entry-level phones.</p>
+        </article>
+
+        <article class="card">
+          <h3>Completely Free & Ad-Free</h3>
+          <p>Zero banner ads, zero pop-ups, and zero locked paywalls—every Hifz tool, audio feature, and Tafsir is free for all users.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        Developed by <strong>Salmanul Faris</strong> •
+        <a href="https://play.google.com/store/apps/details?id=com.salmanul.alquran" target="_blank" rel="noopener">Google Play Store</a> •
+        <a href="https://github.com/salmanulfarisk/al-quran-hifz-audio-tafsir" target="_blank" rel="noopener">GitHub Repository</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
