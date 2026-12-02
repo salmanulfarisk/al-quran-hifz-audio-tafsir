@@ -4,15 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Al Quran: Hifz, Audio, Tafsir — Free Offline Android Quran App</title>
-  <meta name="description" content="Al Quran: Hifz, Audio, Tafsir is a 100% free, ad-free Android app featuring offline Tasmee' voice Hifz recitation aid, 40+ offline Tafsirs, word-by-word translation, and Android Auto audio support." />
-  <meta name="keywords" content="Al Quran, Quran Hifz app, offline Tafsir, Tasmee voice recitation, Quran Android Auto, ad-free Quran app, Quran memorization Android" />
+  <meta name="description" content="100% free, ad-free, offline-first Android Quran app featuring Tasmee' AI Recitation Exam, Voice Verse Finder ('Shazam for Quran'), 40 Tafsirs in 15 languages, offline Quranic Arabic Corpus morphology, 604-page Mushaf, and 5-Waqt Adhan." />
+  <meta name="keywords" content="Al Quran Hifz Audio Tafsir, Tasmee AI Quran exam, Voice Verse Finder Quran, offline Quranic Arabic morphology I'rab, 40 Tafsirs offline, Tajweed Mushaf 604 pages, ad-free Quran Android app" />
   <link rel="canonical" href="https://salmanulfarisk.github.io/al-quran-hifz-audio-tafsir/" />
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Al Quran: Hifz, Audio, Tafsir — Free Offline Android App" />
-  <meta property="og:description" content="Memorize, listen, and study the Holy Quran offline with Tasmee' voice Hifz assistance, 40+ Tafsirs, and Android Auto support. 100% free with zero ads." />
+  <meta property="og:title" content="Al Quran: Hifz, Audio, Tafsir — Free Offline Android Quran App" />
+  <meta property="og:description" content="Serious Hifz memorization with Tasmee' AI Exam, Voice Verse Finder across 6,236 verses, 40 Tafsirs, offline Arabic morphology, 604-page Tajweed Mushaf, and 5-Waqt Adhan. 100% free with zero ads." />
   <meta property="og:url" content="https://salmanulfarisk.github.io/al-quran-hifz-audio-tafsir/" />
+  <meta property="og:image" content="https://salmanulfarisk.github.io/al-quran-hifz-audio-tafsir/screenshots/01_home.jpg" />
 
   <!-- Structured Data for Google & AI Search Engines -->
   <script type="application/ld+json">
@@ -20,7 +21,7 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Al Quran: Hifz, Audio, Tafsir",
-    "operatingSystem": "Android",
+    "operatingSystem": "Android 9.0+",
     "applicationCategory": "ReferenceApplication",
     "offers": {
       "@type": "Offer",
@@ -34,16 +35,25 @@
     "url": "https://salmanulfarisk.github.io/al-quran-hifz-audio-tafsir/",
     "installUrl": "https://play.google.com/store/apps/details?id=com.salmanul.alquran",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.salmanul.alquran",
+    "screenshot": [
+      "https://salmanulfarisk.github.io/al-quran-hifz-audio-tafsir/screenshots/01_home.jpg",
+      "https://salmanulfarisk.github.io/al-quran-hifz-audio-tafsir/screenshots/02_prayer_progress.jpg",
+      "https://salmanulfarisk.github.io/al-quran-hifz-audio-tafsir/screenshots/03_tasmee_exam.jpg",
+      "https://salmanulfarisk.github.io/al-quran-hifz-audio-tafsir/screenshots/04_study_grammar.jpg",
+      "https://salmanulfarisk.github.io/al-quran-hifz-audio-tafsir/screenshots/05_mushaf_reader.jpg"
+    ],
     "softwareVersion": "2.6.4",
     "featureList": [
-      "Offline Tasmee' voice recitation aid for Hifz memorization",
-      "40+ offline Tafsirs and word-by-word translations",
-      "Full Surah and Ayah audio recitation with background playback",
-      "Android Auto media compatibility for hands-free listening",
-      "Lightweight 12.6 MB package optimized for all Android devices",
-      "100% free with zero advertisements or subscriptions"
+      "Voice-Powered Tasmee' AI Recitation Exam with word-by-word accuracy grading",
+      "Offline Voice Verse Finder ('Shazam for Quran') matching across all 6,236 verses",
+      "604-page sub-pixel justified Uthmanic and Indo-Pak Tajweed Mushaf with 8 themes and auto-scroll",
+      "40 offline Tafsirs in 15 languages plus 16 Word-by-Word editions with WBW audio",
+      "Offline Quranic Arabic Corpus with Triliteral Root, Lemma, Sarf (morphology), and I'rab (grammar)",
+      "12 curated audio reciters with verse-by-verse sync, looping, and offline downloads",
+      "5-Waqt Adhan astronomical engine, Qibla compass, Digital Tasbih, Hijri calendar, and 5 home screen widgets",
+      "100% free forever with zero ads, zero subscriptions, and 8 UI languages"
     ],
-    "description": "A lightweight, 100% free and ad-free Android Quran application designed for daily recitation, Hifz memorization with Tasmee' voice assistance, offline Tafsir study, and Android Auto playback."
+    "description": "A 100% free, ad-free, offline-first Android Quran app built for serious Hifz memorization, deep Tadabbur study, and daily worship."
   }
   </script>
 
@@ -51,9 +61,11 @@
     :root {
       --bg: #0b1411;
       --surface: #12201b;
+      --surface-alt: #162822;
       --surface-border: #1e352d;
       --primary: #10b981;
       --primary-hover: #059669;
+      --gold: #f59e0b;
       --text: #f3f7f5;
       --muted: #9eb3aa;
       --badge-bg: rgba(16, 185, 129, 0.14);
@@ -69,19 +81,19 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
 
     .container {
-      max-width: 920px;
+      max-width: 1020px;
       margin: 0 auto;
-      padding: 2.5rem 1.25rem 4rem;
+      padding: 2.25rem 1.25rem 4rem;
     }
 
     header {
       text-align: center;
-      padding: 2rem 0 3rem;
+      padding: 1.75rem 0 2.75rem;
     }
 
     .pill {
@@ -91,22 +103,22 @@
       border: 1px solid rgba(16, 185, 129, 0.35);
       font-size: 0.82rem;
       font-weight: 600;
-      padding: 0.35rem 0.85rem;
+      padding: 0.35rem 0.9rem;
       border-radius: 999px;
       margin-bottom: 1.1rem;
       letter-spacing: 0.02em;
     }
 
     h1 {
-      font-size: clamp(2rem, 5vw, 2.85rem);
+      font-size: clamp(2rem, 5vw, 2.95rem);
       font-weight: 800;
-      line-height: 1.18;
+      line-height: 1.16;
       margin-bottom: 1rem;
       letter-spacing: -0.02em;
     }
 
     .subtitle {
-      max-width: 650px;
+      max-width: 680px;
       margin: 0 auto 2rem;
       color: var(--muted);
       font-size: 1.08rem;
@@ -127,7 +139,7 @@
       color: #04130d;
       font-weight: 700;
       font-size: 1rem;
-      padding: 0.85rem 1.6rem;
+      padding: 0.88rem 1.65rem;
       border-radius: 0.65rem;
       text-decoration: none;
       transition: background 0.18s ease, transform 0.18s ease;
@@ -145,8 +157,8 @@
       color: var(--text);
       border: 1px solid var(--surface-border);
       font-weight: 600;
-      font-size: 0.98rem;
-      padding: 0.85rem 1.4rem;
+      font-size: 0.96rem;
+      padding: 0.88rem 1.4rem;
       border-radius: 0.65rem;
       text-decoration: none;
       transition: border-color 0.18s ease;
@@ -158,9 +170,9 @@
 
     .specs {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
       gap: 0.85rem;
-      margin: 1.5rem 0 3rem;
+      margin: 1rem 0 3.25rem;
       text-align: center;
     }
 
@@ -173,7 +185,7 @@
 
     .spec-value {
       display: block;
-      font-size: 1.2rem;
+      font-size: 1.18rem;
       font-weight: 700;
       color: var(--primary);
     }
@@ -183,35 +195,168 @@
       color: var(--muted);
     }
 
+    section {
+      margin-bottom: 3.5rem;
+    }
+
     h2 {
-      font-size: 1.5rem;
-      margin-bottom: 1.25rem;
+      font-size: 1.55rem;
+      margin-bottom: 0.65rem;
       text-align: center;
     }
 
+    .section-lead {
+      text-align: center;
+      color: var(--muted);
+      max-width: 660px;
+      margin: 0 auto 1.75rem;
+      font-size: 0.98rem;
+    }
+
+    /* Screenshots Gallery */
+    .screenshots-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 1rem;
+    }
+
+    .shot-card {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: 0.85rem;
+      padding: 0.65rem;
+      text-align: center;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .shot-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--primary);
+    }
+
+    .shot-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 0.55rem;
+      display: block;
+      margin-bottom: 0.6rem;
+    }
+
+    .shot-card figcaption {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    /* Feature Cards */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 1.15rem;
-      margin-bottom: 3rem;
     }
 
     .card {
       background: var(--surface);
       border: 1px solid var(--surface-border);
       border-radius: 0.85rem;
-      padding: 1.4rem;
+      padding: 1.45rem;
     }
 
     .card h3 {
       font-size: 1.1rem;
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.6rem;
+      color: var(--primary);
+    }
+
+    .card ul {
+      padding-left: 1.15rem;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    .card li {
+      margin-bottom: 0.45rem;
+    }
+
+    .card li strong {
       color: var(--text);
     }
 
-    .card p {
-      font-size: 0.94rem;
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      border-radius: 0.85rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      padding: 0.9rem 1rem;
+      border-bottom: 1px solid var(--surface-border);
+      text-align: center;
+    }
+
+    th:first-child, td:first-child {
+      text-align: left;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    th {
+      background: var(--surface-alt);
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    th.highlight, td.highlight {
+      background: rgba(16, 185, 129, 0.08);
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Community & Credits */
+    .links-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+      margin-top: 1.25rem;
+    }
+
+    .chip-link {
+      background: var(--surface);
+      border: 1px solid var(--surface-border);
+      color: var(--text);
+      text-decoration: none;
+      padding: 0.55rem 1rem;
+      border-radius: 0.55rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: border-color 0.18s ease;
+    }
+
+    .chip-link:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .dua {
+      text-align: center;
+      font-style: italic;
       color: var(--muted);
+      margin-bottom: 1.25rem;
+      font-size: 0.95rem;
     }
 
     footer {
@@ -219,7 +364,7 @@
       border-top: 1px solid var(--surface-border);
       padding-top: 2rem;
       color: var(--muted);
-      font-size: 0.88rem;
+      font-size: 0.86rem;
     }
 
     footer a {
@@ -235,80 +380,209 @@
 <body>
   <div class="container">
     <header>
-      <span class="pill">100% Free • Zero Ads • Offline First</span>
+      <span class="pill">100% Free Forever • Zero Ads • Works Offline</span>
       <h1>Al Quran: Hifz, Audio, Tafsir</h1>
       <p class="subtitle">
-        A fast, lightweight Android application built for daily Quran recitation, voice-assisted Hifz memorization, deep offline Tafsir study, and hands-free Android Auto listening.
+        A 100% free, ad-free, offline-first Android Quran app built for serious Hifz (memorization), deep Tadabbur (study), and daily worship—requiring Android 9.0 (API 28) or higher.
       </p>
       <div class="cta-group">
         <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.salmanul.alquran" target="_blank" rel="noopener">
-          Get it on Google Play
+          Download on Google Play
         </a>
         <a class="btn-secondary" href="https://github.com/salmanulfarisk/al-quran-hifz-audio-tafsir" target="_blank" rel="noopener">
-          View Project on GitHub
+          GitHub Repository
+        </a>
+        <a class="btn-secondary" href="https://t.me/Tijaniconnect" target="_blank" rel="noopener">
+          Telegram Community
         </a>
       </div>
     </header>
 
-    <section class="specs" aria-label="App Highlights">
+    <section class="specs" aria-label="Core Highlights">
       <div class="spec-item">
-        <span class="spec-value">40+ Tafsirs</span>
-        <span class="spec-label">Available Offline</span>
+        <span class="spec-value">Tasmee' AI</span>
+        <span class="spec-label">Offline Recitation Exam</span>
       </div>
       <div class="spec-item">
-        <span class="spec-value">Tasmee' Hifz</span>
-        <span class="spec-label">Voice Recitation Aid</span>
+        <span class="spec-value">6,236 Verses</span>
+        <span class="spec-label">Voice Verse Finder</span>
       </div>
       <div class="spec-item">
-        <span class="spec-value">~12.6 MB</span>
-        <span class="spec-label">Fast & Lightweight</span>
+        <span class="spec-value">40 Tafsirs</span>
+        <span class="spec-label">15 Languages + 16 WBW</span>
       </div>
       <div class="spec-item">
-        <span class="spec-value">$0 / No Ads</span>
-        <span class="spec-label">No Subscriptions</span>
+        <span class="spec-value">604 Pages</span>
+        <span class="spec-label">Uthmanic & Indo-Pak</span>
+      </div>
+    </section>
+
+    <section aria-labelledby="screenshots-heading">
+      <h2 id="screenshots-heading">App Screenshots</h2>
+      <p class="section-lead">Explore the interface across Hifz recitation testing, Arabic morphology analysis, Tajweed Mushaf reading, and daily prayer tracking.</p>
+      <div class="screenshots-grid">
+        <figure class="shot-card">
+          <img src="screenshots/01_home.jpg" alt="Al Quran Home Dashboard" loading="lazy" />
+          <figcaption>Home Dashboard</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="screenshots/02_prayer_progress.jpg" alt="Prayer Times and Hifz Progress" loading="lazy" />
+          <figcaption>Prayer Times & Progress</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="screenshots/03_tasmee_exam.jpg" alt="Tasmee AI Recitation Exam" loading="lazy" />
+          <figcaption>Tasmee' AI Exam</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="screenshots/04_study_grammar.jpg" alt="Study Mode and Arabic Morphology" loading="lazy" />
+          <figcaption>Study & Morphology</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <img src="screenshots/05_mushaf_reader.jpg" alt="604-Page Tajweed Mushaf Reader" loading="lazy" />
+          <figcaption>Tajweed Mushaf</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="why-heading">
+      <h2 id="why-heading">Why Al Quran?</h2>
+      <p class="section-lead">
+        Most Quran and Hifz apps lock AI voice memorization behind $50–$60/year subscriptions or interrupt worship with ads. Al Quran unlocks every feature completely free.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th class="highlight">Al Quran (This App)</th>
+              <th>Typical Paid Hifz Apps</th>
+              <th>Typical Ad-Supported Apps</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Price & Subscriptions</td>
+              <td class="highlight">100% Free Forever</td>
+              <td>Paid Subscription</td>
+              <td>Free with Ads / Paywall</td>
+            </tr>
+            <tr>
+              <td>Ads & Tracking</td>
+              <td class="highlight">Zero Ads</td>
+              <td>Usually Ad-Free</td>
+              <td>Banner / Interstitial Ads</td>
+            </tr>
+            <tr>
+              <td>Tasmee' AI Recitation Exam</td>
+              <td class="highlight">Included Free</td>
+              <td>Paid Tier Only</td>
+              <td>Not Available</td>
+            </tr>
+            <tr>
+              <td>Voice Verse Finder (Recite to Jump)</td>
+              <td class="highlight">Included Free (Offline)</td>
+              <td>Paid Tier Only</td>
+              <td>Not Available</td>
+            </tr>
+            <tr>
+              <td>Offline Arabic Root & Morphology</td>
+              <td class="highlight">Included Free</td>
+              <td>Limited / Paid</td>
+              <td>Usually Not Available</td>
+            </tr>
+            <tr>
+              <td>40 Tafsirs (15 Languages) & 16 WBW</td>
+              <td class="highlight">Included Free</td>
+              <td>Basic / Paid</td>
+              <td>Basic</td>
+            </tr>
+            <tr>
+              <td>5-Waqt Adhan, Qibla & Hijri Calendar</td>
+              <td class="highlight">Included Free</td>
+              <td>Not Included</td>
+              <td>Ad-Supported</td>
+            </tr>
+            <tr>
+              <td>5 Home Screen Widgets</td>
+              <td class="highlight">Included Free</td>
+              <td>Limited</td>
+              <td>Paid / Ad-Supported</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
     <section aria-labelledby="features-heading">
-      <h2 id="features-heading">Key Features</h2>
+      <h2 id="features-heading">Complete Feature Suite</h2>
       <div class="grid">
         <article class="card">
-          <h3>Tasmee' Voice Hifz Assistant</h3>
-          <p>Practice and test your Quran memorization offline with real-time voice recitation tracking designed to catch missed words and strengthen Hifz retention.</p>
+          <h3>1. Hifz & Tasmee' AI Recitation Exam</h3>
+          <ul>
+            <li><strong>Voice-Powered Tasmee' Exam:</strong> Recite any Surah or custom Ayah range and get real-time word-by-word accuracy grading.</li>
+            <li><strong>Smart Hifz Presets & Next-Range Chaining:</strong> Practice in bite-sized blocks and jump to the next range in one tap.</li>
+            <li><strong>Spaced Repetition (SRS) & Progress:</strong> Track memorized Ayahs, 30-Juz mastery, 90-day study heatmaps, and 30 achievements.</li>
+          </ul>
         </article>
 
         <article class="card">
-          <h3>40+ Offline Tafsirs & Translations</h3>
-          <p>Study classical and contemporary Quranic exegesis alongside word-by-word meanings without requiring an active internet connection.</p>
+          <h3>2. Voice Verse Finder ("Shazam for Quran")</h3>
+          <ul>
+            <li><strong>Instant Offline Verse Search:</strong> Forget which Surah an Ayah is in? Recite a few words and match across all <strong>6,236 verses</strong> instantly without internet.</li>
+          </ul>
         </article>
 
         <article class="card">
-          <h3>Android Auto Audio Support</h3>
-          <p>Listen to continuous Surah and Ayah recitations safely while driving with native Android Auto media controls and background playback.</p>
+          <h3>3. Mushaf Reader (604 Pages)</h3>
+          <ul>
+            <li><strong>Sub-Pixel Justified Layout:</strong> Clean Uthmanic and Indo-Pak Tajweed rendering across all 604 pages.</li>
+            <li><strong>8 Reading Themes & Auto-Scroll:</strong> Day, sepia, and dark themes with 10-step auto-scroll speed and Ayah highlighting.</li>
+            <li><strong>Interactive Tajweed Guide:</strong> Visual diagrams and rules for Makharij, Noon/Meem Sakinah, Qalqalah, Madd, and Waqf.</li>
+          </ul>
         </article>
 
         <article class="card">
-          <h3>High-Contrast Mushaf Reading</h3>
-          <p>Clean, distraction-free Arabic typography with customizable font sizes, bookmarking, and instant Surah and Juz navigation.</p>
+          <h3>4. Deep Study Mode (Tadabbur & Grammar)</h3>
+          <ul>
+            <li><strong>40 Tafsirs in 15 Languages:</strong> Plus 16 Word-by-Word (WBW) editions with WBW audio playback.</li>
+            <li><strong>Offline Quranic Arabic Corpus:</strong> Tap any word to inspect its <strong>Triliteral Root, Lemma, Sarf (morphology), and I'rab (grammar)</strong> offline.</li>
+            <li><strong>Surah Overviews & Indexes:</strong> Curated Quranic Duas and Topics Index.</li>
+          </ul>
         </article>
 
         <article class="card">
-          <h3>Built for Every Android Device</h3>
-          <p>Engineered natively in Kotlin for smooth, crash-free performance and minimal battery or storage usage—even on entry-level phones.</p>
+          <h3>5. Audio & Quranify Player</h3>
+          <ul>
+            <li><strong>12 Curated Reciters:</strong> Verse-by-verse synchronized highlighting, Ayah/Surah looping, background playback, and offline downloads.</li>
+          </ul>
         </article>
 
         <article class="card">
-          <h3>Completely Free & Ad-Free</h3>
-          <p>Zero banner ads, zero pop-ups, and zero locked paywalls—every Hifz tool, audio feature, and Tafsir is free for all users.</p>
+          <h3>6. Daily Worship, Widgets & Backup</h3>
+          <ul>
+            <li><strong>5-Waqt Adhan & Astronomical Engine:</strong> Offline prayer times with Adhan/Takbir notifications, Suhoor/Iftar/Friday reminders, Qibla Compass, Digital Tasbih, and Hijri Calendar.</li>
+            <li><strong>5 Home Screen Widgets:</strong> Prayer Times, Ayah of the Day, Last Read, Khatm Planner, and Tasbih.</li>
+            <li><strong>8 UI Languages & Local Backup:</strong> English, Arabic, Urdu, Indonesian, Turkish, French, Hindi, and Malayalam, plus 10-category local backup and restore.</li>
+          </ul>
         </article>
       </div>
     </section>
 
+    <section aria-labelledby="community-heading">
+      <h2 id="community-heading">Feedback, Community & Privacy</h2>
+      <div class="links-bar">
+        <a class="chip-link" href="https://play.google.com/store/apps/details?id=com.salmanul.alquran" target="_blank" rel="noopener">Google Play Store</a>
+        <a class="chip-link" href="https://t.me/Tijaniconnect" target="_blank" rel="noopener">Join Telegram Community</a>
+        <a class="chip-link" href="https://github.com/salmanulfarisk/al-quran-hifz-audio-tafsir/issues/new?template=bug_report.md" target="_blank" rel="noopener">Report a Bug</a>
+        <a class="chip-link" href="https://github.com/salmanulfarisk/al-quran-hifz-audio-tafsir/issues/new?template=feature_request.md" target="_blank" rel="noopener">Request a Feature</a>
+        <a class="chip-link" href="https://github.com/salmanulfarisk/al-quran-hifz-audio-tafsir/blob/main/PRIVACY.md" target="_blank" rel="noopener">Privacy Policy</a>
+      </div>
+    </section>
+
     <footer>
+      <p class="dua">May Allah accept this effort and make it a source of Sadaqah Jariyah for everyone who reads, memorizes, and shares the Quran.</p>
       <p>
-        Developed by <strong>Salmanul Faris</strong> •
-        <a href="https://play.google.com/store/apps/details?id=com.salmanul.alquran" target="_blank" rel="noopener">Google Play Store</a> •
-        <a href="https://github.com/salmanulfarisk/al-quran-hifz-audio-tafsir" target="_blank" rel="noopener">GitHub Repository</a>
+        Attributions: Quranic Arabic Corpus (v0.4) by Kais Dukes, University of Leeds (<a href="https://corpus.quran.com" target="_blank" rel="noopener">corpus.quran.com</a>) • Scheherazade New & Amiri Typeface (SIL OFL 1.1)
       </p>
     </footer>
   </div>
